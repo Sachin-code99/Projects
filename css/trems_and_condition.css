@@ -1,0 +1,149 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+    
+}
+body
+{
+   background-color: #eef3d0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1400px;   /* safe for large screens */
+  margin: 0px auto;
+  padding: 0 16px;     /* mobile breathing space */
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(189, 99, 47);
+    padding: 5px 25px;
+    width: 100%;
+}
+
+/* Logo */
+.logo
+{
+  margin-top: 5px;
+ box-shadow: 0 0 15px 5px rgba(0, 0, 0, 0.2);
+
+  
+}
+
+/* Desktop menu */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+}
+
+.menu li a:hover {
+  background: rgb(121, 158, 189);
+  border-radius: 6px;
+}
+
+/* Mobile icon */
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+  display: none;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0px;
+  width: 0px;
+  height: 100%;
+  background: rgb(123, 125, 126);
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+/* Sidebar links */
+.sidebar ul {
+  list-style: none;
+  text-align: center;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 35px;
+  color: white;
+  text-decoration: none;
+}
+
+.lists
+{
+    text-align: center;
+}
+.lists p
+{
+    text-align: center;
+    margin: 15px;
+}
+.lists ul {
+  display: inline-block;
+  text-align: left;
+  margin: 10px;
+}
+.lists li{
+    margin: 10px;
+}
+.returnpolicy h1
+{
+    text-align: center;
+    margin: 30px;
+    color: orange ;
+}
+
+
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+
+

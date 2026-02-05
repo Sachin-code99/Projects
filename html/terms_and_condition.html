@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/trems_and_condition.css">
+    <title>Sunshine Technologies</title>
+</head>
+<body>
+     <header class="navbar">
+        <div style="max-width: 1400px; display: flex; align-items: center; justify-content: space-between; width: 100%;">
+
+  <div class="logo"><img src="../images/sunshine_logo.jpg" alt="sachin" width="50px" height="50px"></div>
+
+  <!-- Desktop menu -->
+  <ul class="menu">
+    <li><a href="/index.html">Home</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li><a href="/html/services.html">Services</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+    <li><a href="/html/about.html">About</a></li>
+  </ul>
+
+  <!-- Mobile menu icon -->
+  <span class="menu-icon" onclick="openNav()">☰</span>
+  </div>
+
+</header>
+
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+  <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">×</a>
+  <ul>
+    <li><a href="/index.html">Home</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li><a href="/html/services.html">Services</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+    <li><a href="/html/about.html">About</a></li>
+  </ul>
+</div>
+<!-- ------------------NAVIGATION END----------------- -->
+    
+<div class="container">
+
+      <div class="returnpolicy">
+        <h1>Return and Refund Policy</h1>
+        <div class="lists">
+            <p>This is a place to describe your Return and Refund Policy to buyers.</p>
+            <p>A Return and Refund policy usually consists of:</p>
+           <ul>
+            <li> Terms of return (i.e. number of days)</li>
+            <li>  State of return (e.g. unworn)</li>
+            <li>  Reason for return (e.g. damaged or wrong product)</li>
+            <li>  Process for return (i.e. how to initiate a return, how to contact customer service)</li>
+            <li> Process of refund (i.e. terms of refund, duration, payment details)</li>
+            <li>  Contact details</li>
+            </ul> 
+            </div>
+      </div>
+      </div>
+
+
+
+      
+       <script>
+  function openNav() {
+    document.getElementById("sidebar").style.width = "260px";
+  }
+
+  function closeNav() {
+    document.getElementById("sidebar").style.width = "0";
+  }
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) {
+      closeNav();
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Sunshine Technologies</title>
+    <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+      <header class="navbar">
+                <div style="max-width: 1400px; display: flex; align-items: center; justify-content: space-between; width: 100%;">
+
+  <h1 class="logo"><img src="../images/sunshine_logo.jpg" alt="sachin" width="50px" height="50px"></h1>
+        
+
+  <!-- Desktop menu -->
+  <ul class="menu">
+    <li><a href="/index.html">Home</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li><a href="/html/services.html">Services</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+    <li><a href="/html/about.html">About</a></li>
+  </ul>
+
+  <!-- Mobile menu icon -->
+  <span class="menu-icon" onclick="openNav()">☰</span>
+</header>
+
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+  <a href="javascript:void(0)" class="close-btn" onclick="closeNav()">×</a>
+  <ul>
+    <li><a href="/index.html">Home</a></li>
+    <li><a href="/html/blog.html">Blog</a></li>
+    <li><a href="/html/services.html">Services</a></li>
+    <li><a href="/html/contact.html">Contact</a></li>
+    <li><a href="/html/about.html">About</a></li>
+  </ul>
+</div>
+<div class="container">
+
+
+      <!-- <div class="main_images">
+
+        <div class="part1">
+          <img src="../images/about_item1.jpg" alt="sachin">
+        </div>
+
+        <div class="part2">
+          <img src="../images/about_item2.jpg" alt="sachin">
+        </div>
+
+         <div class="part3">
+          <img src="../images/about_item3.png" alt="sachin">
+        </div>
+    </div> -->
+
+      <h1 style="color: rgb(189, 99, 47);text-align: center;margin-top: 20px;">About Sunshine Technologies</h1>
+
+      <div class="sunshine">
+
+        <div class="sunshine1">
+          <img src="../images/about_image1.jpeg" alt="sachin">
+          <div class="inside_sunshine">
+          <h1>Our Approach </h1>
+          <p>
+            <li>  Improve your efficiency, availability and reliability</li>
+            <li>  Minimize your down time</li>
+            <li>  Help you adopt to new business requirements</li>
+            <li>  Offer you faster problem resolution</li>
+          </p>
+          </div>
+        </div>
+
+        <div class="sunshine2">
+          <img src="../images/about_image.jpg" alt="sachin">
+          <div class="inside_sunshine">
+          <h1>Why SunShine?</h1>
+          <p>
+            <li> Improve your efficiency, availability and reliability</li>
+            <li> Minimize your down time</li>
+            <li> Help you adopt to new business requirements</li>
+            <li> Offer you faster problem resolution</li>
+          </p>
+          </div>
+        </div>
+      </div>
+
+      
+       <footer>
+      <div class="footer_inside">
+      <a href="https://www.facebook.com/"
+        ><i class="fa-brands fa-facebook"></i></i
+      ></a>
+      <a href="https://www.instagram.com/"
+        ><i class="fa-brands fa-instagram"></i
+      ></a>
+      <a href="https://x.com/"><i class="fa-brands fa-x-twitter"></i></a>
+</div>
+      <div class="privacy_policy">
+      <p>Copy right @2026 <a style="color: wheat;" href="https://www.symca.net/" target="_blank">Symca Technologies Pvt. Ltd.</a> -All Rights Reserved</p>
+      <p >privacy policy  -<a style="color: white;" href="/html/terms_and_condition.html">Terms and Conditions</a><p>
+      
+      </div>
+    </footer>
+
+</div>
+
+
+<script>
+  function openNav() {
+    document.getElementById("sidebar").style.width = "260px";
+  }
+
+  function closeNav() {
+    document.getElementById("sidebar").style.width = "0";
+  }
+  window.addEventListener("resize", function () {
+    if (window.innerWidth > 900) {
+      closeNav();
+    }
+  });
+</script>
+
+</body>
+</html>

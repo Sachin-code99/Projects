@@ -1,0 +1,39 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+ul .sidebar
+{
+  width: 20%;
+  background: #635b5b;
+  position: fixed;
+  height: 100%;
+  
+}
+.sidebar li a
+{
+    display: block;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    
+}
+.a
+{
+    margin-left: 21%;
+}
+@media screen and (max-width: 900px) {
+    .sidebar
+    {
+        width: 100%;
+        position: relative;
+        height: auto;
+    }
+      .sidebar li a {
+    float: right;
+    padding: 15px;
+  
+}}
